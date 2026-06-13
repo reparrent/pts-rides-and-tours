@@ -1,9 +1,11 @@
-# pts-rides-and-tours
-marketing flyers and registration for rides and tours
+## Project Status
 
+PTS Rides & Tours is currently in MVP validation. The initial version includes:
 
-# PTS Rides & Tours
+- A Systeme.io landing page
+- STR (Short Term Rental) guest flyer
+- Email-based ride and tour inquiry flow
+- Initial Denver / Front Range tour positioning
+- Service-area and compliance planning notes
 
-A local Arvada / Denver rides and private tour landing-page project built for STR guests, local visitors, and custom Colorado day-trip transportation.
-
-This repository documents the public-facing marketing, flyer copy, landing page iteration, booking flow, and operational planning for the PTS Rides & Tours MVP.
+The goal is to validate demand before investing in a larger booking system, CRM, or custom application.
